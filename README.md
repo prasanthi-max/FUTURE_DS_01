@@ -44,4 +44,7 @@ This project analyzes Superstore sales data using Python. It provides useful bus
 This project demonstrates how Python can be used for business sales analysis and data visualization. The insights obtained can help businesses understand sales trends and improve decision-making.
 =======
 # FUTURE_DS_01
->>>>>>> d0df1cce327fb582eaccda4d86ff844edf24e8bf
+
+## Report on the task 1
+Click the below link to view the report.
+https://prasanthi-max.github.io/FUTURE_DS_01/Task1_Business_Sales_Performance_Analytics.pdf
